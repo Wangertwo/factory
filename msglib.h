@@ -11,7 +11,7 @@ struct MoveMsg {
     }
 };
 
-struct JumpMsg {
+struct JumpMsg { 
     int height;
 
     void speak() {
